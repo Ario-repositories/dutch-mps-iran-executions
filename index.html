@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🇳🇱 Urgent Request to Prevent Executions in Iran</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22></text></svg>">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+    body {
+      min-height: 100vh;
+      background: linear-gradient(145deg, #6b0f0f 0%, #8b1a1a 50%, #c0392b 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+    .main-card {
+      max-width: 1100px;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      backdrop-filter: blur(15px);
+      -webkit-backdrop-filter: blur(15px);
+      border: 1px solid rgba(255, 200, 200, 0.3);
+      border-radius: 2.5rem;
+      padding: 2rem;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.7);
+    }
+    h1 {
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: white;
+      text-align: center;
+      margin-bottom: 0.3rem;
+      text-shadow: 0 4px 15px #00000080;
+      letter-spacing: -0.02em;
+    }
+    .subhead {
+      color: #ffd0d0;
+      font-size: 1.2rem;
+      text-align: center;
+      margin-bottom: 2rem;
+      font-weight: 300;
+    }
+    .recipient-box {
+      background: rgba(40, 10, 10, 0.8);
+      border-radius: 2rem;
+      padding: 1.5rem;
+      margin-bottom: 1.5rem;
+      border: 1px solid #ff8a8a;
+    }
+    .label {
+      color: #ffb8b8;
+      font-weight: 500;
+      margin-bottom: 0.5rem;
+      font-size: 1rem;
+    }
+    .emails-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 0.5rem;
+      color: #fff0f0;
+      font-size: 0.95rem;
+      background: #2a0f0f;
+      padding: 1.2rem 1.5rem;
+      border-radius: 2rem;
+      border: 1px solid #ff6b6b;
+    }
+    .email-item {
+      display: flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+    .email-prefix {
+      color: #ffb3b3;
+      font-weight: 500;
+    }
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin: 1.8rem 0;
+    }
+    .btn {
+      border: none;
+      padding: 1rem 2rem;
+      border-radius: 60px;
+      font-weight: 600;
+      font-size: 1.1rem;
+      cursor: pointer;
+      color: white;
+      box-shadow: 0 8px 20px black;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      flex: 1 1 auto;
+      transition: 0.2s;
+    }
+    .mobile {
+      background: #1e7e44;
+    }
+    .mobile:hover {
+      background: #2e9e5c;
+    }
+    .web {
+      background: #1f4a8a;
+    }
+    .web:hover {
+      background: #2e63b0;
+    }
+    .copy-section {
+      background: rgba(30, 10, 10, 0.7);
+      border-radius: 2rem;
+      padding: 1.8rem;
+      margin: 1.8rem 0;
+      border: 1px solid #ff8a8a;
+    }
+    .copy-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin: 1rem 0;
+    }
+    .copy-btn {
+      background: #4a1f1f;
+      border: 1px solid #ffa0a0;
+      padding: 0.8rem 1.8rem;
+      border-radius: 3rem;
+      color: white;
+      cursor: pointer;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+    .copy-btn:hover {
+      background: #6e2e2e;
+    }
+    .success-msg {
+      background: #1e7e44;
+      color: white;
+      padding: 0.7rem 1.5rem;
+      border-radius: 100px;
+      margin-top: 1rem;
+      animation: fade 2s forwards;
+    }
+    @keyframes fade {
+      0% { opacity: 1; }
+      70% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+    .subject-display {
+      color: white;
+      background: #2f1212;
+      padding: 0.8rem 1.5rem;
+      border-radius: 2rem;
+      margin-bottom: 1rem;
+      border: 1px solid #ff8a8a;
+      word-break: break-word;
+    }
+    .body-preview {
+      background: #1f0c0c;
+      color: #fff0f0;
+      padding: 1.5rem;
+      border-radius: 1.8rem;
+      white-space: pre-wrap;
+      font-size: 0.95rem;
+      border: 1px solid #ff8a8a;
+      max-height: 400px;
+      overflow-y: auto;
+      line-height: 1.6;
+    }
+    .footer-note {
+      text-align: center;
+      color: #ffc0c0;
+      margin-top: 2rem;
+      font-size: 0.95rem;
+    }
+    .mobile-note {
+      background: #2f1212;
+      color: #ffd966;
+      padding: 0.8rem;
+      border-radius: 2rem;
+      text-align: center;
+      margin-bottom: 1rem;
+      font-size: 0.95rem;
+      border: 1px solid #ff8a8a;
+    }
+    .hidden {
+      display: none;
+    }
+    @media (max-width: 600px) {
+      h1 { font-size: 1.8rem; }
+      .btn { padding: 0.8rem 1rem; font-size: 1rem; }
+      .emails-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="main-card">
+    <h1>🇳🇱 Urgent Request to Prevent Executions in Iran</h1>
+    <div class="subhead">Send to all Dutch MPs • Klik op de groene knop om te verzenden</div>
+
+    <!-- Mobile helper note -->
+    <div class="mobile-note">
+      📱 <strong>Mobile:</strong> Tap green button → choose your mail app → all 18 MPs will be in "To" field
+    </div>
+
+    <!-- Recipient List -->
+    <div class="recipient-box">
+      <div class="label">📬 Send to all Dutch MPs (Tweede Kamer):</div>
+      <div class="emails-grid" id="emails-list">
+        <div class="email-item"><span class="email-prefix">•</span> t.aartsen@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> r.vasten@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> e.armut@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> m.bamenga@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> b.becker@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> d.vdberg@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> m.bikker@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> h.bevers@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> h.bontenbal@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> d.boswijk@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> r.brekelmans@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> e.vdburg@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> i.coenradie@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> l.dassen@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> b.eerdmans@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> u.ellian@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> c.vdplas@tweedekamer.nl</div>
+        <div class="email-item"><span class="email-prefix">•</span> i.rooderkerk@tweedekamer.nl</div>
+      </div>
+      <!-- Hidden raw emails for copy function -->
+      <div class="hidden" id="emails-raw">t.aartsen@tweedekamer.nl; r.vasten@tweedekamer.nl; e.armut@tweedekamer.nl; m.bamenga@tweedekamer.nl; b.becker@tweedekamer.nl; d.vdberg@tweedekamer.nl; m.bikker@tweedekamer.nl; h.bevers@tweedekamer.nl; h.bontenbal@tweedekamer.nl; d.boswijk@tweedekamer.nl; r.brekelmans@tweedekamer.nl; e.vdburg@tweedekamer.nl; i.coenradie@tweedekamer.nl; l.dassen@tweedekamer.nl; b.eerdmans@tweedekamer.nl; u.ellian@tweedekamer.nl; c.vdplas@tweedekamer.nl; i.rooderkerk@tweedekamer.nl</div>
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="btn-group">
+      <button class="btn mobile" id="mobileBtn">📱 Open in Mail App (alle 18 MP's)</button>
+      <button class="btn web" id="webBtn">🌐 Gmail Web</button>
+    </div>
+
+    <!-- Copy Section -->
+    <div class="copy-section">
+      <div class="label">📋 Copy Options (English instructions):</div>
+      <div class="copy-row">
+        <button class="copy-btn" id="copyAddresses">📧 Copy All Addresses</button>
+        <button class="copy-btn" id="copySubject">📌 Copy Subject (Dutch)</button>
+        <button class="copy-btn" id="copyBody">📄 Copy Full Email (Dutch)</button>
+      </div>
+      <div id="successMsg" style="min-height: 2.5rem;"></div>
+
+      <!-- Subject (Dutch) -->
+      <div class="label">📨 Onderwerp (Subject):</div>
+      <div class="subject-display" id="subjectText">Verzoek om politieke sponsoring voor Iraanse demonstranten met acuut executierisico</div>
+
+      <!-- Email Body (Dutch) -->
+      <div class="label">📄 Email body (Dutch):</div>
+      <div class="body-preview" id="bodyText">
+Geachte mevrouw/heer,
+
+Wij schrijven u als betrokken inwoners van Nederland met directe familie- en netwerkbanden in Iran.
+
+Sinds 8 en 9 januari 2026 is de situatie in Iran opnieuw ernstig geëscaleerd. Betrouwbare mensenrechtenbronnen rapporteren grootschalig dodelijk geweld tegen demonstranten, massale arrestaties, gedwongen bekentenissen en versnelde procedures zonder fundamentele waarborgen van een eerlijk proces. In dat kader verkeren meerdere demonstranten in acuut gevaar om op korte termijn te worden geëxecuteerd.
+
+Wij verzoeken u daarom dringend om politieke sponsoring (politieke "adoptie") te aanvaarden voor één of meer personen die momenteel een imminent executierisico lopen.
+
+Onder politieke sponsoring verstaan wij dat u als lid van de Tweede Kamer publiekelijk het lot van een specifieke gevangene onder uw hoede neemt en structureel politieke aandacht genereert, onder meer door:
+ 1. het openbaar maken van de zaak, bijvoorbeeld via uw X-account,
+ 2. het stellen van Kamervragen en het verzoeken om diplomatieke interventie,
+ 3. het bevorderen van internationale druk op de Iraanse autoriteiten met het oog op opschorting van de executie en waarborging van fundamentele rechtsbescherming.
+
+Tijdens de "Vrouw, Leven, Vrijheid"-protesten na de dood van Mahsa (Jina) Amini hebben Europese parlementariërs politieke sponsoring ingezet om individuele gevangenen zichtbaar te maken. Die internationale zichtbaarheid en politieke druk hebben in meerdere gevallen bijgedragen aan uitstel of heroverweging van executies. In situaties van dreigende doodstraf kan publieke politieke bescherming van doorslaggevend belang zijn.
+
+De lijst met namen en beschikbare dossierinformatie van personen met acuut executierisico is toegankelijk via de volgende beveiligde link:
+
+https://drive.google.com/drive/folders/1uNe75UZbO9qUUUThOgjbgXfuVohrvgG_?usp=sharing
+
+Wij verzoeken u vriendelijk:
+ 1. aan te geven of u bereid bent politieke sponsoring te aanvaarden voor één of meer personen op deze lijst, bij voorkeur op zeer korte termijn gezien de urgentie,
+ 2. uw sponsoring publiekelijk bekend te maken via uw sociale media account om maximale zichtbaarheid en aanvullende parlementaire steun te bevorderen.
+
+Wij zijn vanzelfsprekend bereid om nadere informatie, verificatie of contactgegevens van familieleden te verstrekken, voor zover dit veilig en verantwoord kan gebeuren.
+
+Met hoogachting,
+[Your Name / Your City]
+      </div>
+    </div>
+
+    <div class="footer-note">
+      ⚡ Click green button for mobile • Blue button for Gmail • Copy buttons work in English
+    </div>
+  </div>
+
+  <script>
+    // Email data
+    const emailAddresses = [
+      "t.aartsen@tweedekamer.nl",
+      "r.vasten@tweedekamer.nl",
+      "e.armut@tweedekamer.nl",
+      "m.bamenga@tweedekamer.nl",
+      "b.becker@tweedekamer.nl",
+      "d.vdberg@tweedekamer.nl",
+      "m.bikker@tweedekamer.nl",
+      "h.bevers@tweedekamer.nl",
+      "h.bontenbal@tweedekamer.nl",
+      "d.boswijk@tweedekamer.nl",
+      "r.brekelmans@tweedekamer.nl",
+      "e.vdburg@tweedekamer.nl",
+      "i.coenradie@tweedekamer.nl",
+      "l.dassen@tweedekamer.nl",
+      "b.eerdmans@tweedekamer.nl",
+      "u.ellian@tweedekamer.nl",
+      "c.vdplas@tweedekamer.nl",
+      "i.rooderkerk@tweedekamer.nl"
+    ];
+    
+    const subject = document.getElementById('subjectText').innerText;
+    const body = document.getElementById('bodyText').innerText;
+
+    // Show success message
+    function showSuccess(message) {
+      const div = document.getElementById('successMsg');
+      div.innerHTML = `<div class="success-msg">✓ ${message}</div>`;
+      setTimeout(() => div.innerHTML = '', 2000);
+    }
+
+    // Mobile button - opens mail app with ALL 18 MPs in To field
+    document.getElementById('mobileBtn').addEventListener('click', function() {
+      const mailtoString = `mailto:${emailAddresses.join(',')}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.location.href = mailtoString;
+    });
+
+    // Web button - opens Gmail
+    document.getElementById('webBtn').addEventListener('click', function() {
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${emailAddresses.join(',')}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+      window.open(gmailUrl, '_blank');
+    });
+
+    // Copy addresses
+    document.getElementById('copyAddresses').addEventListener('click', function() {
+      navigator.clipboard.writeText(emailAddresses.join('; ')).then(() => {
+        showSuccess('All 18 addresses copied to clipboard');
+      }).catch(() => {
+        alert('Copy failed. Please select manually.');
+      });
+    });
+
+    // Copy subject
+    document.getElementById('copySubject').addEventListener('click', function() {
+      navigator.clipboard.writeText(subject).then(() => {
+        showSuccess('Subject copied to clipboard');
+      }).catch(() => {
+        alert('Copy failed. Please select manually.');
+      });
+    });
+
+    // Copy body
+    document.getElementById('copyBody').addEventListener('click', function() {
+      navigator.clipboard.writeText(body).then(() => {
+        showSuccess('Full email body copied to clipboard');
+      }).catch(() => {
+        alert('Copy failed. Please select manually.');
+      });
+    });
+  </script>
+</body>
+</html>
